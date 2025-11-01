@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zalando</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <div class="logo">ZALANDO</div>
+      <div class="menu-toggle" id="menu-toggle">&#9776;</div>
+      <nav>
+        <ul>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Kids</a></li>
+          <li><a href="#">Sale</a></li>
+          <li><a href="#">Stores</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="content">
+      <h1>Express Your Style</h1>
+      <p>Trendy, affordable fashion for everyone.</p>
+      <a href="#" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products">
+    <div class="container">
+      <h2>Featured Products</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('zudioimg4.jpg')" alt="Floral Summer Dress"></div>
+          <h3>Floral Summer Dress</h3>
+          <p>₹799</p>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('zudioimg3.jpg')" alt="Casual Men's Shirt"></div>
+          <h3>Casual Men's Shirt</h3>
+          <p>₹899</p>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('zudioimg7.avif')" alt="Kids Printed T-Shirt"></div>
+          <h3>Kids' Printed T-Shirt</h3>
+          <p>₹499</p>
+        </div>
+        <div class="product-card">
+          <div class="product-img" style="background-image: url('zudioimg6.jpg')" alt="Lightweight Jacket"></div>
+          <h3>Lightweight Jacket</h3>
+          <p>₹1299</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Offer Section -->
+  <section class="offer">
+    <div class="offer-image">
+      <img src="exclusive.png" alt="Smart Band 4">
+    </div>
+    <div class="offer-info">
+      <p class="availability">Exclusively Available on <span>Zalando</span></p>
+      <h1>Smart Band 4</h1>
+      <p class="description">
+        The Mi Smart Band 4 features a 39.9% larger (than Mi Band 3) AMOLED color
+        full-touch display with adjustable brightness, so everything is clear as can be.
+      </p>
+      <a href="#" class="btn">Buy Now →</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <p>Follow us on
+        <a href="#">Facebook</a> |
+        <a href="#">Instagram</a> |
+        <a href="#">Twitter</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    // Navbar Toggle
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.querySelector('nav ul');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
